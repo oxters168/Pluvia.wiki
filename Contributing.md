@@ -18,7 +18,7 @@ Most of the enforced formatting can be done through the `formatKotlin` gradle ta
 
 See the [.editorconfig](https://github.com/oxters168/Pluvia/blob/master/.editorconfig) for applied rules.
 
-Some manual formatting / style that may need to be applied manually. 
+Some formatting and style that may need to be applied manually. 
 
 - Settings > Editor > Code Style > Kotlin: Tab Size, Indent, Continuation Intent should be set to `4`
 - No wilcards, such as: `import kotlinx.coroutines.*`. ktLint will fail when building or `formatKotlin` is used. Replace any wildcards with the full import. 
