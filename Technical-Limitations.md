@@ -1,4 +1,4 @@
-Most technical limitations/issues that may occur from [Winlator](https://winlator.org/) will most likely happen in Pluvia when playing a game once a game is launched to be played.
+Most technical limitations/issues that may occur from [Winlator](https://winlator.org/) will most likely happen once a downloaded game is launched using Pluvia
 
 When a game is downloaded and 'Play' is pressed. It will spin up a container just like how Winlator operates. Right now (for Pluvia) there is no configuration that can be applied to change the way our container implementation work differently. `This is a future task to be done.` 
 
