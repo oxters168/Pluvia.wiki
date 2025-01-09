@@ -14,7 +14,9 @@ Android Studio may be able to automatically grab the latest SDK dependencies bas
 
 This project uses a bit of an opinionated code style, this may change over time while the codebase starts to mature. 
 
-Most of the enforced formatting can be done through the 'formatKotlin` gradle task applied in the project. This will apply rules we get for ktLint to apply throughout the project. Though some formatting will fail or unable to be applied. 
+Most of the enforced formatting can be done through the `formatKotlin` gradle task applied in the project. This will apply rules we get for ktLint to apply throughout the project. Though some formatting will fail or unable to be applied. 
+
+See the [.editorconfig](https://github.com/oxters168/Pluvia/blob/master/.editorconfig) for applied rules.
 
 Some manual formatting / style that may need to be applied manually. 
 
