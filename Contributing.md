@@ -1,0 +1,25 @@
+Contributions are always welcome, this page will be focused on Contributing or setting this project up in Android Studio. 
+
+Assuming the project has already been Cloned via Android Studio or opened from downloading from git or Github. 
+
+# Prerequisites
+Android Studio may be able to automatically grab the latest SDK dependencies based on the project, however if it does not for any reason, here is a list of what SDK components should be downloaded through the SDK manager. 
+
+- Android SDK Build-Tools
+- NDK (Side by side)
+- Cmake
+- Android SDK Platform-Tools
+
+# Style Guide
+
+This project uses a bit of an opinionated code style, this may change over time while the codebase starts to mature. 
+
+Most of the enforced formatting can be done through the 'formatKotlin` gradle task applied in the project. This will apply rules we get for ktLint to apply throughout the project. Though some formatting will fail or unable to be applied. 
+
+Some manual formatting / style that may need to be applied manually. 
+
+- Settings > Editor > Code Style > Kotlin: Tab Size, Indent, Continuation Intent should be set to `4`
+- No wilcards, such as: `import kotlinx.coroutines.*`. ktLint will fail when building or `formatKotlin` is used. Replace any wildcards with the full import. 
+
+
+(...to be continued)
