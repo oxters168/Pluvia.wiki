@@ -7,7 +7,7 @@ Pressing `OK` or touching outside of the dialog will close it and not show up ag
 
 TLDR: You can go into Settings > View latest crash > Read the log and optionally save it.
 
-If you get a crash before logging it, you can the crash report manually in your phone's user storage. 
+If you get a crash before logging in successfully, you can the crash report manually in your phone's user storage. 
 It should be saved here: `/<user storage>/Android/data/com.OxGames.Pluvia/files/crash_logs/`
 
 ----
