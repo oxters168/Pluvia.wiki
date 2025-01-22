@@ -2,6 +2,8 @@ Most technical limitations/issues that may occur from [Winlator](https://winlato
 
 ---
 
+# Container Settings
+
 Winlator container settings has been added since v1.2.0. There are a couple of ways to configure containers. 
 
 ### Default Config
