@@ -12,8 +12,9 @@ It should be saved here: `/<user storage>/Android/data/com.OxGames.Pluvia/files/
 
 ----
 
-If you're building the app through command line or Android Studio with the `debug` build variant, please scrub any log cat lines before submitting. 
+If you're building the app through command line or Android Studio with the `debug` build variant, please scrub any sensitive log cat lines before submitting!
 
-Debugging mode will print sensitive information as it can be useful to developers developing this app. We don't want your sensitive information posted publicly!
+Debugging mode will print sensitive information as it can be useful to developers developing this app.<br>
+We don't want your sensitive information posted publicly!
 
 `Release mode does not print any 'debug' lines from Pluvia or debug lines printed by your phones operating system!`
