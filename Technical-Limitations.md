@@ -27,6 +27,8 @@ We don't provide support trying to figure out the "best" settings for your devic
 
 ----
 
+# Known Limitations
+
 Some limitations we're aware of. Please note this list may change as the project matures.
 - DRM games `do not` work. 
 - No touch controls
