@@ -23,5 +23,20 @@ Some formatting and style that may need to be applied manually.
 - Settings > Editor > Code Style > Kotlin: Tab Size, Indent, Continuation Intent should be set to `4`
 - No wilcards, such as: `import kotlinx.coroutines.*`. ktLint will fail when building or `formatKotlin` is used. Replace any wildcards with the full import. 
 
-
 (...to be continued)
+
+# Before submitting a Pull Request
+
+We have a GitHub Action runner that will check project for any lint errors. If the project hasn't been linted before submission. The approved run will fail for rules that we don't have bypassed above. 
+
+If you use Android Studio for development, there are two options that you can run easily to properly lint the app. 
+In your Run/Debug configuration (left of the Run button) should be two options. 
+- `Pluvia [formatKotlin]` which will automatically try and fix formatting. 
+- `Pluvia [lintKotlin]` which will run and list any formatting issues. 
+
+Any build failures will show you where the linting failed at. Correct as needed and try again until its successful. 
+
+If you prefer gradle to build the project, you can use these params to do the same. 
+- `./gradle formatKotlin`
+- `./gradle lintKotlin`
+
