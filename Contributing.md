@@ -37,6 +37,6 @@ In your Run/Debug configuration (left of the Run button) should be two options.
 Any build failures will show you where the linting failed at. Correct as needed and try again until its successful. 
 
 If you prefer gradle to build the project, you can use these params to do the same. 
-- `./gradle formatKotlin`
-- `./gradle lintKotlin`
+- `./gradlew :app:formatKotlin`
+- `./gradlew :app:lintKotlin`
 
