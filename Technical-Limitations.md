@@ -44,5 +44,3 @@ Some limitations we're aware of. Please note this list may change as the project
 
 
 You can take a look at Pluvia's [project board](https://github.com/users/oxters168/projects/1) to see what issues are noted, features/bugs prioritized, and other quality of life improvements we're aware of. 
-
-Test beans
