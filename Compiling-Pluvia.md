@@ -10,3 +10,13 @@
 8. `java -jar .\bundletool-all-1.18.1.jar build-apks --bundle=app-release.aab --output=app-release.aab.apks --mode=universal`. This wil use debug signing as is. 
 9. An `.apks` file will be made, open it with 7-Zip
 10. Extract out `universal.apk` and you're done! 🥳 
+
+### Creating `.txz` files
+
+`tar -cJf archive.txz -C /path/to/folder .`
+
+### Creating `.zstd` files
+
+`tar -C /path/to/folder -cf archive.tar .`
+
+`zstd archive.tar -o archive.tar.tzst`
