@@ -15,8 +15,8 @@
 
 `tar -cJf archive.txz -C /path/to/folder .`
 
-### Creating `.zstd` files
+### Creating `.tzst` files
 
 `tar -C /path/to/folder -cf archive.tar .`
 
-`zstd archive.tar -o archive.tar.tzst`
+`zstd archive.tar -o archive.tzst`
