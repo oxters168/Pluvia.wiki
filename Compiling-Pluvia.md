@@ -20,3 +20,7 @@
 `tar -C /path/to/folder -cf archive.tar .`
 
 `zstd archive.tar -o archive.tzst`
+
+### Adding new DXVK versions
+
+Download the desired version of DXVK from the [releases](https://github.com/doitsujin/dxvk/releases) page. Extract the `x32` and `x64` files contained within the compressed file into a folder. Rename `x32` to `syswow64` and `x64` to `system32` then follow the process above for creating a `.tzst` file on the folder containing these folders.
